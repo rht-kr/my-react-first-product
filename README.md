@@ -1,12 +1,25 @@
-# React + Vite
+# My React First Product — Component Showcase
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean **React 19 + Vite** showcase demonstrating modular component structuring (`<App />` → `<ProductTab />` → `<Product />`) with interactive styling and local UI state.
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Live:** https://rht-kr.github.io/my-react-first-product/
+- **Portfolio:** https://professional-portfolio-one-mauve.vercel.app
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Clean Component Tree:** Toggle **Inspect Component Tree** to visually outline `<App />`, `<ProductTab />`, and `<Product />` boundaries live
+- **Interactive Color Swatches:** Switch each product card's accent color and artwork tint live
+- **Wishlist & Bag Counters:** Save favorites and add products (with selected color) to the bag with toast feedback
+- **Custom Inline SVG Product Icons:** Crisp, lightweight vector graphics with zero broken external images
+- **Responsive Studio UI:** Clean light-mode editorial design across desktop, tablet, and mobile
+
+## Run Locally
+
+```bash
+npm install
+npm run dev
+npm run lint
+npm run build
+```
